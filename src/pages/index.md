@@ -1,5 +1,5 @@
 ---
-layout: home
+layout: ../layouts/Home.astro
 title: "Coding 4 Conservation"
 ---
 <p><em>A year-long mentorship program in R-based data analysis and communication for Malagasy students with ongoing research projects in ecology, conservation, biodiversity science, and related fields which runs from February 2024 to January 2025.</em></p>
@@ -58,5 +58,5 @@ Please stay tuned for our replies!</center></p>
 <div style="vertical-align: middle; text-align: center;">
 	<img src="assets/img/partners/UCCGH.jpg" alt="University of Chicago Center for Global Health" style="width: 10em; max-width: 30%; vertical-align: middle;" />
 	
-	<div style="clear: both;">&nbsp;</div>
+<div style="clear: both;">&nbsp;</div>
 </div>

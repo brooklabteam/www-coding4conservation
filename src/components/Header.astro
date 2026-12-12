@@ -1,0 +1,25 @@
+---
+const { title } = Astro.props;
+const items = [
+  ["Syllabus", "/syllabus"],
+  ["Preparation", "/preparation"],
+  ["Students", "/students"],
+  ["Mentors", "/mentors"],
+];
+---
+<header>
+  <nav class="navbar navbar-expand-lg navbar-light bg-light rounded" aria-label="navbar">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="/"><img src="/assets/img/PhyloPic.d6cfb28f.Roberto-D-az-Sibaja.Lemur_Lemur-catta_Lemuridae.png" alt="" style="height:1em; padding:0; margin: 0 1em 0 0;" />Coding 4 Conservation</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar" aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbar">
+        <ul class="navbar-nav me-auto mb-2 mb-md-0">
+          {items.map(([label, href]) => <li class="nav-item"><a class={"nav-link" + (title === label ? " active" : "")} href={href}>{label}</a></li>)}
+        </ul>
+      </div>
+    </div>
+  </nav>
+</header>

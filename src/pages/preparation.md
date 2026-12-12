@@ -1,7 +1,6 @@
 ---
+layout: ../layouts/Page.astro
 title: "Preparation"
-layout: page
-permalink: /preparation
 ---
 <div class="bs-callout bs-callout-warning">
  <p>We are currently accepting applications for our 2024 cohort.</p>

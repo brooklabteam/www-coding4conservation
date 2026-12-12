@@ -1,8 +1,16 @@
 {
   "name": "www-coding4conservation",
   "private": true,
-  "description": "Wrangler tooling for the Cloudflare Worker that serves the Jekyll build (_site). The site itself is built with Jekyll/Bundler.",
+  "description": "Astro site for coding4conservation.org, served by a Cloudflare Worker (static assets from _site).",
   "devDependencies": {
     "wrangler": "^4.173.1"
+  },
+  "dependencies": {
+    "astro": "7.5.1"
+  },
+  "scripts": {
+    "build": "astro build",
+    "dev": "astro dev",
+    "preview": "astro preview"
   }
 }
