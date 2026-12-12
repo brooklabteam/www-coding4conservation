@@ -15,6 +15,9 @@ function staticFiles(dir, prefix = "") {
   return out;
 }
 
+// File names come from the disk, so escape them before they go into the XML.
+const xml = (s: string) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&apos;");
+
 export function GET() {
   const pages = Object.keys(import.meta.glob("./*.md")) // every Markdown page; the 404 page is not one
     .sort()
@@ -23,7 +26,7 @@ export function GET() {
   const urls = [...pages, ...files];
   const body = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${urls.map((u) => `<url>\n<loc>${site.url}${u}</loc>\n</url>`).join("\n")}
+${urls.map((u) => `<url>\n<loc>${xml(site.url + u)}</loc>\n</url>`).join("\n")}
 </urlset>
 `;
   return new Response(body, { headers: { "Content-Type": "application/xml; charset=utf-8" } });
