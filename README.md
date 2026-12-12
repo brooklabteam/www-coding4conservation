@@ -2,4 +2,4 @@
 
 ### Basics
 
-**www-coding4conservation** is a [Jekyll](https://jekyllrb.com/)-generated static site. The published site is deployed using [Cloudflare Pages](https://pages.cloudflare.com) with a domain registered via [Cloudflare](https://www.cloudflare.com).
+**www-coding4conservation** is a [Jekyll](https://jekyllrb.com/)-generated static site. The published site is deployed as a [Cloudflare Worker](https://developers.cloudflare.com/workers/) serving static assets with a domain registered via [Cloudflare](https://www.cloudflare.com).
