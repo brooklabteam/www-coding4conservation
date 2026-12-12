@@ -47,7 +47,7 @@ On this slide, please summarize (a) your overall research question, (b) the data
 We recommend including 1-2 visual aids (e.g. figures or diagrams) that will help you explain key aspects of the research. Please keep the text on your slide to a minimum. Do not attempt to explain all of the details of your project – stick to the essentials and keep it simple. You will be kept to time.
 
 To speed up progress on the presentation day, we will collect slides in advance and share from a common computer, while you present. 
-**<span style="color:red"> We ask that you please submit the PDF version of your slide [here ↗](https://airtable.com/shrB0M73fZ2HfqBdu) by midnight on Friday, June 10 in advance of arrival to the workshop.</span>**
+**<span style="color:red"> We ask that you please submit the PDF version of your slide by midnight on Friday, June 10 in advance of arrival to the workshop.</span>**
 
  Please use the following naming convention upon submission: "C4C_2022_Prep_Slide_LastName_FirstName.pdf"
 

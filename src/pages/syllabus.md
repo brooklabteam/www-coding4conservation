@@ -41,7 +41,7 @@ We are currently developing the 2024 syllabus. In the meantime, check out the 20
 * [Wednesday, July 27](https://uchicago.zoom.us/j/99929766081?pwd=UDFqeFdlbGhlWXczdWdRSFVraDlsQT09): Community biodiversity analysis tutorial  (**Katie Young**)
   * [Community biodiversity tutorial](/assets/tutorials/C4C-Community-Biodiversity.zip)
 * *Mentor/Mentee Goal: Outline 3-5 figures and accompany analyses for final paper*
-  * [Please fill out this assignment form as a mentor/mentee pair by Friday, August 12!](https://airtable.com/shr7pnohLmQvINE2h)
+  * Please fill out this assignment form as a mentor/mentee pair by Friday, August 12!
 
 
 **Week 5: Building and fitting compartmental models in ecology**
@@ -64,10 +64,10 @@ We are currently developing the 2024 syllabus. In the meantime, check out the 20
 * [Tuesday, September 6](https://uchicago.zoom.us/j/99418545098?pwd=emxTWkVkOEpsdFFnRUtoWmlxMGowUT09): Workshop Session 1
 * [Wednesday, September 7](https://uchicago.zoom.us/j/99418545098?pwd=emxTWkVkOEpsdFFnRUtoWmlxMGowUT09): Workshop Session 2
 
-* [Please submit your workshop slides here by Monday, September 5!](https://airtable.com/shrkkEl0MuIcvMVZd)
+* Please submit your workshop slides by Monday, September 5!
 
 * *Mid-Session Feedback: We would like to get your feedback on the course!*
-  * [Students, please fill out this feedback form!](https://airtable.com/shr3dbMDBzbDDNBJp)
+  * Students, please fill out this feedback form!
 
 * *Mentor/Mentee Goal: Conclude Figure 2 for final paper*
 
@@ -84,7 +84,7 @@ We are currently developing the 2024 syllabus. In the meantime, check out the 20
 
 **Week 10: Research updates**
 * [Wednesday, November 23](https://uchicago.zoom.us/j/94061518080?pwd=Zno2cHBOajhrSDVTWEhlSC9hcWVmdz09): Full group check-in + research updates
-* [Please submit your slides here by Monday, November 21!](https://airtable.com/shrrrb4QoaucYvah1)
+* Please submit your slides by Monday, November 21!
 * *Mentor/Mentee Goal: Write introduction to final paper*
 
 **Week 11: Research updates**
