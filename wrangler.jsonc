@@ -1,7 +1,8 @@
 {
   // Cloudflare Worker (static assets) for coding4conservation.org. Config: www-infra topics/build-and-deploy.md.
   // The Workers Builds build command is set in the dashboard (Workers Builds ignores [build] here):
-  //   bundle install && bundle exec jekyll build
+  //   npm run build   (Astro; output goes to _site)
+  // Preview (non-production branch) builds have their own build command in the same Builds settings: set both.
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "www-coding4conservation",
   "main": "src/worker.js",

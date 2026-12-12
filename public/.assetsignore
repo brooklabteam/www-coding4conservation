@@ -1,0 +1,6 @@
+# Files in this folder that Wrangler must not upload (gitignore syntax). Jekyll skipped dot-files, so
+# R workspace files inside the rendered tutorials were never published; keep it that way.
+.RData
+.Rhistory
+.Rproj.user
+.DS_Store

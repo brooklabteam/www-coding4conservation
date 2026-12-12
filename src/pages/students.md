@@ -1,7 +1,6 @@
 ---
-layout: page
+layout: ../layouts/Page.astro
 title: Students
-permalink: /students
 ---
 Here are some profiles about the students in the 2022 cohort, and their projects...
 

@@ -1,7 +1,6 @@
 ---
+layout: ../layouts/Page.astro
 title: "Syllabus"
-layout: page
-permalink: /syllabus
 ---
 We are currently developing the 2024 syllabus. In the meantime, check out the 2022 syllabus below.
 

@@ -1,7 +1,6 @@
 ---
-layout: page
+layout: ../layouts/Page.astro
 title: Mentors
-permalink: /mentors
 ---
 We are currently recruiting mentors for 2024. In the meantime, check out our mentors from 2022.
 
