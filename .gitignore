@@ -14,3 +14,7 @@ node_modules/
 
 # Astro
 .astro/
+
+# lychee (weekly external link check)
+.lycheecache
+lychee-report.md
