@@ -4,7 +4,7 @@
 
 This is the [Coding4Conservation](https://coding4conservation.org) website: an [Astro](https://astro.build) static site deployed as a Cloudflare Worker (static assets). It shares its base structure with the [Brook Lab website](https://brooklab.org) ([brooklabteam/www](https://github.com/brooklabteam/www)).
 
-**Not Jekyll any more (since 2026-12-12).** It was ported to Astro after [brooklabteam/www-ekipafanihy](https://github.com/brooklabteam/www-ekipafanihy), the pilot; see `brooklabteam/www-infra` `topics/ssg-migration.md`. The [brooklabteam/www CLAUDE.md](https://github.com/brooklabteam/www/blob/main/CLAUDE.md) still describes the Jekyll sites, so its notes on layouts, `_config.yml` and `bundle` do not apply here.
+**Not Jekyll any more (since 2026-12-12).** It was ported to Astro after [brooklabteam/www-ekipafanihy](https://github.com/brooklabteam/www-ekipafanihy), the pilot; see `brooklabteam/www-infra` `topics/ssg-migration.md`. All four Brook Lab sites are on Astro now; the [brooklabteam/www CLAUDE.md](https://github.com/brooklabteam/www/blob/main/CLAUDE.md) is the fullest guide to the shared conventions (news posts are www-only).
 
 ## Local Development
 
