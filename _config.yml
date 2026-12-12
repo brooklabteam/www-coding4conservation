@@ -16,7 +16,6 @@ exclude:
   - CLAUDE.md
   - README.md
   - coding4conservation.Rproj
-  - functions
   - src
   - wrangler.jsonc
   - package.json
