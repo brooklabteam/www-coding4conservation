@@ -9,3 +9,16 @@ plugins:
 
 include:
   - _redirects
+
+# Files that are not part of the site. Jekyll would otherwise copy them into
+# _site and publish them (e.g. https://coding4conservation.org/CLAUDE.md).
+exclude:
+  - CLAUDE.md
+  - README.md
+  - coding4conservation.Rproj
+  - functions
+  - src
+  - wrangler.jsonc
+  - package.json
+  - package-lock.json
+  - node_modules

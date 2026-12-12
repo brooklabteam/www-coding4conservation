@@ -52,6 +52,17 @@ jobs:
         run: |
           gem install bundler-audit
           bundle-audit check --update
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: .node-version
+          cache: npm
+      - name: Validate the Cloudflare Worker config
+        # Dry run only: bundles src/worker.js and reads _site; deploys nothing.
+        env:
+          WRANGLER_SEND_METRICS: "false"
+        run: |
+          npm ci
+          npx wrangler deploy --dry-run
 
   # Merge Dependabot's minor/patch PRs once `build` has passed. Majors stay
   # manual. This job runs only after `build` succeeds, so nothing merges
