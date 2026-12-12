@@ -21,5 +21,5 @@
     // The Worker only runs for the Plausible proxy; everything else is served as static assets.
     "run_worker_first": ["/pio/*"]
   }
-  // The production domain is deliberately NOT declared here yet. Add it (as a custom domain) on cutover day.
+  // The production domain is a Worker Custom Domain set in the Cloudflare dashboard, not declared here.
 }
