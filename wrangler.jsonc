@@ -10,8 +10,10 @@
   "observability": {
     "enabled": true
   },
-  // Branch/PR previews on workers.dev (<branch>-www-coding4conservation.carabrook.workers.dev).
-  // Set here rather than in the dashboard so it stays in version control.
+  // Keep the production workers.dev address (www-coding4conservation.carabrook.workers.dev) and branch/PR previews
+  // (<branch>-www-coding4conservation.carabrook.workers.dev) on. Both are set explicitly so every deploy matches this file
+  // instead of falling back to Wrangler's defaults.
+  "workers_dev": true,
   "preview_urls": true,
   "previews": {},
   "assets": {
